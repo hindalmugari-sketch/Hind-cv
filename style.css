@@ -1,0 +1,31 @@
+body {
+    font-family: arial, helvetica, sans-serif;
+    background-color: #F7F4FC;
+    margin: 30px;
+}
+
+h1 {
+    color: white;
+    background-color: #967BB6;
+    padding: 30px;
+}
+
+h2 {
+    color: #967BB6;
+    background-color: #E6E6FA;
+    padding: 5px;
+}
+
+li {
+    padding: 5px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    color: white;
+    background-color: #967BB6;
+    padding: 15px;
+}
